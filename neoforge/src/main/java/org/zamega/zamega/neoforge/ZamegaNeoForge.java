@@ -46,11 +46,13 @@ public final class ZamegaNeoForge {
         convert("chimechite", "chimechite");
         convert("chandelurite", "chandelurite");
 
-        convert("absolitez", "absolitez");
+        convert("absolitez", "absolite_z");
         convert("baxcalibrite", "baxcalibrite");
         convert("garchompitez", "garchompite_z");
         convert("golisopite", "golisopite");
         convert("lucarionitez", "lucarionite_z");
+        convert("tatsugirinite", "tatsugirinite");
+        convert("heatranite", "heatranite");
     }
 
     private static void convert(String oldId, String newId) {

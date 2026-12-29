@@ -17,12 +17,9 @@ public class ZamegaItems {
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ZamegaMod.MOD_ID, Registries.ITEM);
 
     public static RegistrySupplier<Item> DARKRANITE = registerMegaStone("darkranite");
-    public static RegistrySupplier<Item> HEATRANITE = registerMegaStone("heatranite");
     public static RegistrySupplier<Item> MAGEARNITE = registerMegaStone("magearnite");
-    public static RegistrySupplier<Item> TATSUGIRINITE = registerMegaStone("tatsugirinite");
     public static RegistrySupplier<Item> ZERAORITE = registerMegaStone("zeraorite");
     public static RegistrySupplier<Item> ZYGARDITE = registerMegaStone("zygardite");
-    public static final RegistrySupplier<Item> ANGE = registerHelditems("ange");
 
     private static RegistrySupplier<Item> registerMegaStone(String name) {
         return ITEMS.register(name, () -> new MegaStone(
